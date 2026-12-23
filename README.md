@@ -38,3 +38,8 @@ provider's pricing page. One account per provider; respect provider terms.
 ## License
 
 MIT
+
+## Pro 版与更多 Skill
+
+实战手册 Pro 版（Agent 轮换池配置、排障表、每日检查清单）及 AI短剧脚本分镜、薅羊毛线报、小红书文案等 Skill，在支付宝 SkillPay 货架订阅：https://skillpay.alipay.com/public/shelly-skills
+
